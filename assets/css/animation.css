@@ -1,0 +1,93 @@
+/* ==========================================================================
+   ANIMATION UTILITIES & GSAP 3D MOTION HELPERS
+   Compositor-only properties (transform, opacity, clip-path)
+   ========================================================================== */
+
+.split-line-wrap {
+  display: block;
+  overflow: hidden;
+}
+
+.split-line-inner {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+/* 3D Perspective Elements */
+.js-3d-reveal,
+.js-clip-reveal {
+  transform-style: preserve-3d;
+  will-change: transform, opacity, clip-path;
+}
+
+/* Floating gentle 3D hover motion */
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateZ(30px) translateY(0px);
+  }
+  50% {
+    transform: translateZ(38px) translateY(-10px);
+  }
+}
+
+.float-gentle {
+  animation: floatGentle 5.5s ease-in-out infinite;
+}
+
+/* Map point subtle pulse */
+@keyframes mapNodePulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  70% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+
+.map-node-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: mapNodePulse 2.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* Scroll indicator arrow bounce */
+@keyframes scrollArrowPulse {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(5px);
+  }
+}
+
+.scroll-indicator-icon {
+  animation: scrollArrowPulse 1.8s ease-in-out infinite;
+}
+
+/* Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .float-gentle,
+  .map-node-ring,
+  .scroll-indicator-icon {
+    animation: none !important;
+  }
+
+  .preloader {
+    display: none !important;
+  }
+
+  .grain-orbit-3d-wrap {
+    transform: none;
+  }
+
+  * {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,11 +1,29 @@
-<div align="center">
+# Hương Việt Rice — Website Doanh Nghiệp Xuất Khẩu Gạo
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Concept: **FROM THE GOLDEN FIELDS TO THE WORLD**
 
-  <h1>Built with AI Studio</h2>
+## Công nghệ sử dụng
+- HTML5, CSS3 thuần (không viết CSS inline), JavaScript thuần (ES Modules)
+- Bootstrap 5 (Grid & Utilities)
+- GSAP + ScrollTrigger (3D Perspective Scroll, Z-axis depth, Horizontal 3D Product Gallery, Pinned Storytelling, SVG draw)
+- Lenis Smooth Scroll
+- Lucide Icons
+- Google Fonts: **Montserrat** (toàn trang, hỗ trợ tiếng Việt)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Cấu trúc thư mục
+- `index.html`: Trang chủ 13 section hoàn chỉnh
+- `about.html`: Câu chuyện thương hiệu & vùng nguyên liệu
+- `products.html`: Danh mục sản phẩm gạo xuất khẩu với bộ lọc
+- `product-detail.html`: Chi tiết thông số kỹ thuật theo từng loại gạo (`?slug=...`)
+- `blog.html`: Danh sách bài viết ngành gạo
+- `blog-detail.html`: Chi tiết bài viết (`?slug=...`)
+- `contact.html`: Trang liên hệ & biểu mẫu báo giá xuất khẩu
+- `assets/css/`: `style.css`, `animation.css`, `responsive.css`
+- `assets/js/`: `main.js`, `lenis.js`, `animation.js`, `interaction.js`, `data.js`
+- `assets/svg/`: `rice-emblem.svg`
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Khởi chạy local
+```bash
+npm install
+npm run dev
+```

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tin tức & Chuyên đề — Hương Việt Rice</title>
+    <meta
+      name="description"
+      content="Tin tức ngành gạo Việt Nam, quy trình chế biến gạo chất lượng cao, câu chuyện vùng nguyên liệu và kỹ thuật canh tác bền vững."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/style.css" />
+    <link rel="stylesheet" href="/assets/css/animation.css" />
+    <link rel="stylesheet" href="/assets/css/responsive.css" />
+  </head>
+  <body>
+    <div class="page-transition-veil" aria-hidden="true"></div>
+
+    <header class="site-header is-light-page">
+      <div class="container h-100">
+        <div class="header-inner">
+          <a href="index.html?skipLoader=1" class="brand-wordmark">
+            <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <path d="M32 54V12" stroke="#E7B83D" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M32 43C23 42 18 36 18 28C25 28 30 34 32 43Z" fill="#E7B83D" />
+              <path d="M32 34C41 33 46 27 46 19C39 19 34 25 32 34Z" fill="#F3D778" />
+            </svg>
+            <span>Hương Việt</span>
+          </a>
+
+          <nav class="header-nav d-none d-lg-flex" aria-label="Điều hướng chính">
+            <a href="index.html?skipLoader=1" class="header-nav-link">Trang chủ</a>
+            <a href="about.html" class="header-nav-link">Giới thiệu</a>
+            <a href="products.html" class="header-nav-link">Sản phẩm</a>
+            <a href="blog.html" class="header-nav-link is-active">Bài viết</a>
+            <a href="contact.html" class="header-nav-link">Liên hệ</a>
+          </nav>
+
+          <div class="header-actions">
+            <a href="contact.html" class="btn-hv btn-hv--gold btn-hv--sm d-none d-sm-inline-flex">
+              Liên hệ xuất khẩu
+            </a>
+            <button id="mobile-menu-open" class="mobile-menu-toggle d-lg-none" type="button" aria-label="Mở menu">
+              <i data-lucide="menu" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+      <div class="d-flex align-items-center justify-content-between">
+        <span class="brand-wordmark">Hương Việt</span>
+        <button id="mobile-menu-close" class="mobile-menu-toggle" type="button" aria-label="Đóng menu">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav class="mobile-drawer-nav">
+        <a href="index.html?skipLoader=1" class="mobile-drawer-link">Trang chủ</a>
+        <a href="about.html" class="mobile-drawer-link">Giới thiệu</a>
+        <a href="products.html" class="mobile-drawer-link">Sản phẩm</a>
+        <a href="blog.html" class="mobile-drawer-link is-active">Bài viết</a>
+        <a href="contact.html" class="mobile-drawer-link">Liên hệ</a>
+      </nav>
+      <div class="mobile-drawer-cta pt-3">
+        <a href="contact.html" class="btn-hv btn-hv--gold w-100">Liên hệ xuất khẩu</a>
+      </div>
+    </div>
+
+    <main>
+      <section class="subpage-hero">
+        <div class="container">
+          <span class="section-kicker">Góc nhìn chuyên sâu</span>
+          <h1 class="display-heading display-heading--xl js-split-heading mb-4">
+            TIN TỨC &amp; CÂU CHUYỆN<br />
+            <span class="text-gold">NGÀNH GẠO VIỆT NAM</span>
+          </h1>
+          <p class="lead-copy mb-0">
+            Cập nhật xu hướng thị trường gạo quốc tế, công nghệ xay xát và câu chuyện canh tác bền vững tại vùng châu thổ sông Cửu Long.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-white perspective-stage">
+        <div class="container">
+          <div id="blog-list-grid" class="row g-4"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-giant-statement">VIETNAM RICE.<br />GLOBAL QUALITY.</div>
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 pt-4 border-top border-light-subtle">
+          <div class="small text-light-muted">
+            © 2026 Công ty Cổ phần Xuất khẩu Gạo Hương Việt.
+          </div>
+          <button id="back-to-top" type="button" class="back-to-top-btn">
+            <span>Lên đầu trang</span>
+            <i data-lucide="arrow-up" width="15" height="15" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/assets/js/main.js"></script>
+  </body>
+</html>

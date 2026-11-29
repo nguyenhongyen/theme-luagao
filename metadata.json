@@ -1,0 +1,6 @@
+{
+  "name": "Hương Việt Rice — Xuất khẩu gạo Việt Nam",
+  "description": "Website doanh nghiệp xuất khẩu gạo Việt Nam chuẩn quốc tế: From the Golden Fields to the World.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
